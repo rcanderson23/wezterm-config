@@ -86,6 +86,11 @@ local keys = {
      mods = mod.SUPER,
      action = wezterm.action.IncreaseFontSize,
    },
+   {
+      key = 'z',
+      mods = 'LEADER',
+      action = wezterm.action.TogglePaneZoomState,
+    },
 
    -- background controls --
    {
