@@ -47,6 +47,11 @@ local keys = {
          end),
       }),
    },
+   {
+      key = 'a', -- Change this to whichever follow-up key you prefer (e.g., 'h' or 'LeftArrow')
+      mods = 'LEADER|CTRL',
+      action = act.SendKey { key = 'a', mods = 'CTRL' },
+   },
 
    -- cursor movement --
    { key = 'LeftArrow',  mods = mod.SUPER,     action = act.SendString('\u{1b}OH') },
