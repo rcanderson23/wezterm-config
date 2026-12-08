@@ -170,6 +170,20 @@ local keys = {
    },
 }
 
+if platform.is_linux then
+   -- Linux key events can retain Shift after mapping these symbols.
+   table.insert(keys, {
+      key = [[mapped:"]],
+      mods = 'LEADER|SHIFT',
+      action = act.SplitVertical({ domain = 'CurrentPaneDomain' }),
+   })
+   table.insert(keys, {
+      key = 'mapped:%',
+      mods = 'LEADER|SHIFT',
+      action = act.SplitHorizontal({ domain = 'CurrentPaneDomain' }),
+   })
+end
+
 -- stylua: ignore
 ---@type table<string, Key[]>
 local key_tables = {
