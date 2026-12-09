@@ -9,6 +9,8 @@ return {
    webgpu_power_preference = 'HighPerformance',
    webgpu_preferred_adapter = gpu_adapters:pick_best(),
    underline_thickness = '1.5pt',
+   -- https://github.com/wezterm/wezterm/issues/8153#issuecomment-5742018868
+   window_decorations = 'MACOS_USE_BACKGROUND_COLOR_AS_TITLEBAR_COLOR|TITLE|RESIZE',
 
    -- cursor
    animation_fps = 120,
